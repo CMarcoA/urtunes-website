@@ -6,16 +6,13 @@ function ProductDemo() {
                 <h2 className="section-title">PLAY our Product Demonstration</h2>
 
                 <p className="section-description">
-                    Explore URTunes and discover how users can browse, discover, and purchase music from independent artists
+                    The product demonstration is still ongoing. The walkthrough is being put together, so there is no video to play yet.
                 </p>
 
-                <video className="demo-video" controls preload="metadata">
-                    <source
-                        src={`${import.meta.env.BASE_URL}demo.mp4`}
-                        type="video/mp4"
-                    />
-                    Your browser does not support video playback.
-                </video>
+                <div className="demo-status">
+                    <p className="demo-status-label">Ongoing</p>
+                    <p>The recording will be added here once the demo is finished.</p>
+                </div>
 
                 <ul className="demo-points">
                     <li>Browsing and searching for music</li>
