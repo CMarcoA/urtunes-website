@@ -10,8 +10,8 @@ function ProductDemo() {
                 </p>
 
                 <div className="demo-status">
-                    <p className="demo-status-label">Ongoing</p>
-                    <p>The recording will be added here once the demo is finished.</p>
+                    <p className="demo-status-label">Recording in progress</p>
+                    <p>music video coming soon</p>
                 </div>
 
                 <ul className="demo-points">
