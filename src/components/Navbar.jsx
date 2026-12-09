@@ -1,16 +1,16 @@
 import {
-    AudioLines,
     LayoutGrid,
     CirclePlay,
     Users,
     FileText
 } from 'lucide-react';
+import logo from '../assets/urtunes-logo.png';
 
 function Navbar() {
     return (
         <nav>
             <div className="nav-brand">
-                <AudioLines size={28} />
+                <img className="nav-logo" src={logo} alt="" />
                 <h1>URTunes</h1>
             </div>
 

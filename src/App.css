@@ -30,6 +30,12 @@ nav h1 {
     color: #C6A5FF;
 }
 
+.nav-logo {
+    height: 36px;
+    width: auto;
+    display: block;
+}
+
 .nav-group a {
     color: #D2C9DF;
     text-decoration: none;
