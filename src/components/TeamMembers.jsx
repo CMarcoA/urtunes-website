@@ -71,16 +71,15 @@ function TeamMembers() {
                         role="Cart, Database & Web Development"
                         photo={`${import.meta.env.BASE_URL}marco-teamcard.jpg`}
                         contributions={[
-                            "Developed the shopping cart and checkout system",
-                            "Implemented SQLite database persistence",
-                            "Developed unit tests for cart and purchase functionality",
-                            "Designed and developed the React presentation website"
+                            "Designed and implemented the shopping cart and checkout system, including account-specific carts, purchase validation and song library integration",
+                            "Developed SQLite persistence layer, transitioning the application from stub persistence to a relational database",
+                            "Managed the Cart feature with unit and integration tests, and additionally review code and helped refactored certain parts to improve app",
+                            "Developed project presentation website (React, Vite, JavaScript and CSS)"
                         ]}
                         skills={[
-                            "SQLite and relational database integration",
-                            "Dependency injection and layered architecture",
-                            "Unit testing and regression testing",
-                            "React, JavaScript and CSS development"
+                            "Relational database design, SQLite integration and SQL queries within Android applications",
+                            "Software Engineering SOLID Principles, Layered architecture",
+                            "Automated unit and integration test, JUnit testing in Android Studio"
                         ]}
                     />
                 </div>
