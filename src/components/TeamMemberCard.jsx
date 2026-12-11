@@ -3,7 +3,7 @@ import { UserRound } from 'lucide-react';
 import DropDown from './DropDown.jsx';
 
 function TeamMemberCard({ name, role, photo, contributions, skills }) {
-    const [detailsOpen, setDetailsOpen] = useState(true);
+    const [detailsOpen, setDetailsOpen] = useState(false);
 
     function toggleDetails(event) {
         setDetailsOpen(event.currentTarget.open);
