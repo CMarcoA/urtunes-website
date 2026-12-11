@@ -569,8 +569,8 @@ a:focus-visible {
     object-fit: cover;
 }
 
-.team-avatar img,
-.team-avatar svg {
+.team-avatar.is-spinning img,
+.team-avatar.is-spinning svg {
     animation: vinyl-spin 8s linear infinite;
 }
 

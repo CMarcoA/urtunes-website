@@ -4,9 +4,20 @@ import DropDown from './DropDown.jsx';
 
 function TeamMemberCard({ name, role, photo, contributions, skills }) {
     const [detailsOpen, setDetailsOpen] = useState(false);
+    const [spinning, setSpinning] = useState(false);
 
-    function toggleDetails(event) {
-        setDetailsOpen(event.currentTarget.open);
+    function toggleContributions(event) {
+        const open = event.currentTarget.open;
+        setDetailsOpen(open);
+        setSpinning(open);
+    }
+
+    function toggleSkills(event) {
+        const open = event.currentTarget.open;
+        setDetailsOpen(open);
+        if (!open) {
+            setSpinning(false);
+        }
     }
     const contributionList = contributions.length > 0
         ? contributions
@@ -19,7 +30,7 @@ function TeamMemberCard({ name, role, photo, contributions, skills }) {
         <div className="team-member-card">
 
             <div className="team-member-header">
-                <div className="team-avatar">
+                <div className={`team-avatar${spinning ? ' is-spinning' : ''}`}>
                     {photo ? (
                         <img src={photo} alt={name} />
                     ) : (
@@ -37,7 +48,7 @@ function TeamMemberCard({ name, role, photo, contributions, skills }) {
                 <DropDown
                     title="Contributions"
                     open={detailsOpen}
-                    onToggle={toggleDetails}
+                    onToggle={toggleContributions}
                     information={
                         <ul>
                             {contributionList.map((item) => (
@@ -50,7 +61,7 @@ function TeamMemberCard({ name, role, photo, contributions, skills }) {
                 <DropDown
                     title="Technical Skills Gained"
                     open={detailsOpen}
-                    onToggle={toggleDetails}
+                    onToggle={toggleSkills}
                     information={
                         <ul>
                             {skillList.map((skill) => (
