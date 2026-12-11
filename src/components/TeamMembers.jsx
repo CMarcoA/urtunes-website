@@ -16,47 +16,35 @@ function TeamMembers() {
                         role="Navigation, store, and song previews"
                         photo={`${import.meta.env.BASE_URL}joel-teamcard.jpg`}
                         contributions={[
+                            "Proposed some of the initial music app concept",
                             "Created a navigation bar to switch between major app views",
                             "Contributed to the store page layout and its functionality",
-                            "Built the song previews feature"
+                            "Built the song previews feature",
+                            "Frequently reviewed code and made some bug fixes",
+                            "Working on the video, but I'll put credits into the demo video itself"
                         ]}
                         skills={[
                             "Working in branches, creating merge requests, and resolving merge conflicts",
                             "Reviewing code and applying software principles to improve code quality",
-                            "Making UI layouts for Android phones and working with Android Studio"
+                            "Planning features and breaking them down into stories and tasks",
+                            "Making UI layouts for Android phones and working with Android studio"
                         ]}
                     />
 
                     <TeamMemberCard
                         name="Nazar"
-                        role="Song Library"
+                        role=""
                         photo={`${import.meta.env.BASE_URL}nazar-teamcard.jpg`}
-                        contributions={[
-                            "Developed the personal song library",
-                            "Implemented access to users' music collections",
-                            "Integrated library functionality with other application features"
-                        ]}
-                        skills={[
-                            "Android UI development",
-                            "Data persistence and retrieval",
-                            "Integration between application components"
-                        ]}
+                        contributions={[]}
+                        skills={[]}
                     />
 
                     <TeamMemberCard
                         name="Raymond"
-                        role="Authentication & User Management"
+                        role=""
                         photo={`${import.meta.env.BASE_URL}raymond-teamcard.jpg`}
-                        contributions={[
-                            "Implemented user login and authentication",
-                            "Developed user account management",
-                            "Handled user-related application logic"
-                        ]}
-                        skills={[
-                            "Authentication and account management",
-                            "Input validation and error handling",
-                            "Android development and software architecture"
-                        ]}
+                        contributions={[]}
+                        skills={[]}
                     />
 
                     <TeamMemberCard
