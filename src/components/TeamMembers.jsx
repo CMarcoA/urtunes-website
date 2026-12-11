@@ -60,18 +60,21 @@ function TeamMembers() {
                     />
 
                     <TeamMemberCard
-                        name="Daxx"
-                        role="Songs & Playlists"
+                        name="Daxx Wagner"
+                        role="Song Library"
                         photo={`${import.meta.env.BASE_URL}daxx-teamcard.jpg`}
                         contributions={[
-                            "Developed song-related functionality",
-                            "Implemented playlist management",
-                            "Contributed to music organization features"
+                            "Proposed the initial concept for the video presentation",
+                            "Implemented the entirety of the Song Library feature",
+                            "Created majority of integration tests for sprint 2",
+                            "Assisted in documentation contributions for sprint 1 and 3",
+                            "Assisted in code reviewing and refactoring",
+                            "Wrote the vision statement"
                         ]}
                         skills={[
-                            "Java and Android development",
-                            "Managing relationships between data objects",
-                            "Component integration and software design"
+                            "Working in Git within a team environment, as in proper commit/merge/branch procedures with respect to other team members",
+                            "Interfacing with Android Studio systems and syntax",
+                            "Using test suite libraries such as Mockito and Junit to write tests for my code"
                         ]}
                     />
 
