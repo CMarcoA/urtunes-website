@@ -6,7 +6,7 @@ function ProductDemo() {
                 <h2 className="section-title">PLAY our Product Demonstration</h2>
 
                 <p className="section-description">
-                    The product demonstration is still ongoing. The walkthrough is being put together, so there is no video to play yet.
+                    Watch our full demo with a side of music video.
                 </p>
 
                 <div className="demo-status">
