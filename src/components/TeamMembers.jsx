@@ -8,7 +8,7 @@ function TeamMembers() {
                     SECTION 3 - Meet the Team
                 </p>
 
-                <h2 className="section-title">LISTEN to what the team has to say about URTunes</h2>
+                <h2 className="section-title">LISTEN to what the team has to say</h2>
 
                 <div className="team-grid">
                     <TeamMemberCard
