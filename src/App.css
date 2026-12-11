@@ -569,6 +569,11 @@ a:focus-visible {
     object-fit: cover;
 }
 
+.team-avatar img,
+.team-avatar svg {
+    animation: vinyl-spin 8s linear infinite;
+}
+
 .setlist {
     display: grid;
     grid-template-columns: 280px 1fr;
@@ -697,6 +702,12 @@ a:focus-visible {
     animation: audio-pulse 2s ease-in-out infinite alternate;
 }
 
+@keyframes vinyl-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
 @keyframes audio-pulse {
     0% {
         transform: scaleY(0.15);
@@ -712,7 +723,9 @@ a:focus-visible {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .audio-bar {
+    .audio-bar,
+    .team-avatar img,
+    .team-avatar svg {
         animation: none;
     }
 
