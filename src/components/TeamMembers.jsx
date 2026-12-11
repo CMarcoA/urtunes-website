@@ -49,7 +49,7 @@ function TeamMembers() {
 
                     <TeamMemberCard
                         name="Daxx Wagner"
-                        role="Song Library"
+                        role="Song library, Integration testing, Documentation"
                         photo={`${import.meta.env.BASE_URL}daxx-teamcard.jpg`}
                         contributions={[
                             "Proposed the initial concept for the video presentation",
