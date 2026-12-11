@@ -663,6 +663,10 @@ a:focus-visible {
     line-height: 1.6;
 }
 
+.setlist-notes-body > p + p {
+    margin-top: 14px;
+}
+
 .retrospective-card {
     background-color: #1D142C;
     color: #D2C9DF;

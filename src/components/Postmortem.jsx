@@ -3,8 +3,8 @@ import DropDown from './DropDown.jsx';
 
 const tracks = [
     { number: '01', title: 'What Went Well' },
-    { number: '02', title: 'Lessons' },
-    { number: '03', title: 'Technical Challenges' },
+    { number: '02', title: 'What Went Wrong' },
+    { number: '03', title: 'Lessons about Teamwork' },
     { number: '04', title: 'Iteration 2 Retrospective', encore: true },
 ];
 
@@ -42,28 +42,34 @@ function Postmortem() {
                         <h3>{track.number} - {track.title}</h3>
 
                         {selected === 0 && (
-                            <ul>
-                                <li>Almost all important user actions were added in the first iteration.</li>
-                                <li>All 5 new features we planned for iteration 2 made it in, and we added any missing functionality from iteration 1.</li>
-                                <li>We always made changes in branches, and kept the standard of 3 approvals for every merge request.</li>
-                                <li>We took code improvement suggestions seriously, and only accepted tech debt when we needed to get features out on time.</li>
-                                <li>Everyone completed their responsibilities. In the few cases where someone ran out of time, they made sure to address it in the next iteration.</li>
-                            </ul>
+                            <>
+                                <p>
+                                    Our vision for URTunes was pretty ambitious from the start. We came up with many ideas for features, some which were more involved than we initially thought. Despite many challenges we faced along the way, we managed to implement every feature we originally set out to. Of course, they did not all turn out exactly as we imagined, but given the time constraints and our initial unfamiliarity with some aspects of the development process, this is a significant achievement.
+                                </p>
+                                <p>
+                                    We never broke our policy to get 3 approvals for each MR, and took each other's suggestions seriously. Another thing we never compromised on was tests; every new addition of logic to the codebase came with its own tests, and as a result our project coverage was quite good. Every member completed their assigned responsibilities each iteration, or in the cases where the workload was vastly underestimated, got it done in a later iteration.
+                                </p>
+                            </>
                         )}
 
                         {selected === 1 && (
-                            <ul>
-                                <li>Code review made a noticeable difference. Having more than one person look at code they didn't write caught things the author missed.</li>
-                                <li>Communication was vital at every stage, especially to get everyone's components working together.</li>
-                                <li>On a project this size, a lot of things ended up being more work than we anticipated.</li>
-                                <li>We need to set aside time to get everyone's code into main and still have everything working. Leaving all the merge requests until the very end of the iteration did not go well.</li>
-                            </ul>
+                            <p>
+                                We made some major oversights in the earlier iterations, some being failing to ensure our project met all build requirements until iteration 2, failing to verify that all tests passed in our main branch before submitting iteration 1, and not leaving a realistic amount of time to finalize and submit the first 2 iterations before the deadlines. Generally, we started working on our tasks later than we should have, as we were naive to just how much time it takes to write tests and respond to feedback on MRs, all while learning how to use Android Studio, other libraries such as Mockito, and apply new concepts learnt in class. The overarching lack of time was probably the main cause of technical debt in the project, since we usually prioritized getting working features out over code quality.
+                            </p>
                         )}
 
                         {selected === 2 && (
-                            <ul>
-                                <li>Handling the activity lifecycle, including media player issues and the back button.</li>
-                            </ul>
+                            <>
+                                <p>
+                                    Starting out, most of us were not well accustomed to developing software in a team. It's nice to know what everything does since you wrote all of it yourself, but we did not have that luxury when tackling this project. In the first iteration, everyone created a separate component of the app, so when it came time to merge it all into the main branch, we had not left ourselves a comfortable amount of time to do so. We quickly learned from this, and by iteration 3 we properly understood the amount of time needed to resolve conflicts and get features in. We also hadn't well accounted for the extra time needed to revise our code early on, given feedback from other members.
+                                </p>
+                                <p>
+                                    Communication was ongoing throughout the term, to ensure we worked as a cohesive unit. Meetings and asynchronous updates on our Discord server were necessary to make sure all tasks were delegated to somebody, to keep everyone up to date on the state of the project, and to address issues and questions that came up along the way. This process taught us the level of communication it takes to create and maintain projects of a larger scale than we'd dealt with in the past, and the value of good communication more generally.
+                                </p>
+                                <p>
+                                    More information on how we improved as a team from iteration 1 to 3 can be found in the retrospective.
+                                </p>
+                            </>
                         )}
 
                         {selected === 3 && (
