@@ -38,6 +38,7 @@ function Postmortem() {
                     </div>
 
                     <div className={`setlist-notes postmortem-card ${track.encore ? 'retrospective-card' : ''}`}>
+                        <div key={selected} className="setlist-notes-body">
                         <h3>{track.number} - {track.title}</h3>
 
                         {selected === 0 && (
@@ -127,6 +128,7 @@ function Postmortem() {
                                 />
                             </>
                         )}
+                        </div>
                     </div>
                 </div>
             </div>

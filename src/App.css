@@ -603,6 +603,7 @@ a:focus-visible {
     font: inherit;
     text-align: left;
     cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 .setlist-track:last-child {
@@ -626,6 +627,18 @@ a:focus-visible {
 
 .setlist-notes {
     min-height: 240px;
+    transition: background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease;
+}
+
+.setlist-notes-body {
+    animation: setlist-fade 0.35s ease;
+}
+
+@keyframes setlist-fade {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
 }
 
 .setlist-notes.retrospective-card {
@@ -729,6 +742,12 @@ a:focus-visible {
         animation: none;
     }
 
+    .setlist-notes-body {
+        animation: none;
+    }
+
+    .setlist-track,
+    .setlist-notes,
     .playlist-inner,
     .playlist-cover,
     .drop-down::details-content,
