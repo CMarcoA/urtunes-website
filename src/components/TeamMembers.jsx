@@ -20,8 +20,8 @@ function TeamMembers() {
                             "Created a navigation bar to switch between major app views",
                             "Contributed to the store page layout and its functionality",
                             "Built the song previews feature",
-                            "Frequently reviewed code and made some bug fixes",
-                            "Working on the video, but I'll put credits into the demo video itself"
+                            "Created the project video demonstration",
+                            "Frequently reviewed code and made some bug fixes"
                         ]}
                         skills={[
                             "Working in branches, creating merge requests, and resolving merge conflicts",
@@ -32,19 +32,40 @@ function TeamMembers() {
                     />
 
                     <TeamMemberCard
-                        name="Nazar"
-                        role=""
+                        name="Nazar Dyakiv"
+                        role="Upload, trending, and data analytics"
                         photo={`${import.meta.env.BASE_URL}nazar-teamcard.jpg`}
-                        contributions={[]}
-                        skills={[]}
+                        contributions={[
+                            "Created the upload album feature that allows users to upload their songs files to the app",
+                            "Added the trending feature in the store page",
+                            "Made the data analytics feature that displays the commercial performance of a user using bar charts",
+                            "Contributed in code review and fixing bugs"
+                        ]}
+                        skills={[
+                            "Developed version control skills by collaborating on a team project using git",
+                            "Interact with existing code written by other developers",
+                            "Working with android frameworks in android studio",
+                            "Gained experience writing unit tests with Mockito and writing integration tests against a real system"
+                        ]}
                     />
 
                     <TeamMemberCard
-                        name="Raymond"
-                        role=""
+                        name="Raymond Ogunrinde"
+                        role="Accounts, search, and promotions"
                         photo={`${import.meta.env.BASE_URL}raymond-teamcard.jpg`}
-                        contributions={[]}
-                        skills={[]}
+                        contributions={[
+                            "Built account creation, login and sign-up",
+                            "Built search and filter so users can find music",
+                            "Built the sales and promotions feature so artists can put their own albums on sale, and the discounted prices show in the store and cart",
+                            "Created a dedicated account page that shows account info, with log out and start promotion options",
+                            "Designed the app logo and launcher icon and frequently reviewed code and made bug fixes"
+                        ]}
+                        skills={[
+                            "Designing normalized SQLite schemas and writing versioned migrations that preserve existing user data",
+                            "Writing isolated unit tests with Mockito and integration tests against a real SQLite database",
+                            "Building Android UIs on a layered architecture with dependency injection and SOLID/DRY principles",
+                            "Collaborating through a feature-branch Git workflow: merge requests, resolving merge conflicts, and recovering lost work with shelves and stashes"
+                        ]}
                     />
 
                     <TeamMemberCard
@@ -68,7 +89,7 @@ function TeamMembers() {
 
                     <TeamMemberCard
                         name="Marco Andrew"
-                        role="Cart, Database & Web Development"
+                        role="Cart, SQLite Database, and the presentation site"
                         photo={`${import.meta.env.BASE_URL}marco-teamcard.jpg`}
                         contributions={[
                             "Designed and implemented the shopping cart and checkout system, including account-specific carts, purchase validation and song library integration",

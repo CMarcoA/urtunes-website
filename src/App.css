@@ -356,7 +356,7 @@ a:focus-visible {
     margin-bottom: 0;
 }
 
-.demo-status {
+.demo-player {
     width: 100%;
     max-width: 860px;
     margin: 0 auto 20px;
@@ -364,28 +364,14 @@ a:focus-visible {
     background-color: #1D142C;
     border: 1px solid #4a326e;
     aspect-ratio: 16 / 9;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 32px;
-    box-sizing: border-box;
+    overflow: hidden;
 }
 
-.demo-status-label {
-    margin: 0 0 8px;
-    color: #C6A5FF;
-    font-size: 14px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-}
-
-.demo-status p:last-child {
-    margin: 0;
-    max-width: 420px;
-    color: #D2C9DF;
-    line-height: 1.5;
+.demo-player iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
 }
 
 .demo-points {

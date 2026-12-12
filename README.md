@@ -1,16 +1,56 @@
-# React + Vite
+# URTunes Project Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This website was developed to showcase our COMP 3350 project, URTunes. It provides an overview of our application, its main features, a product demonstration, team member contributions, and our project postmortem.
 
-Currently, two official plugins are available:
+## Access the Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The site is hosted on GitHub Pages: [https://cmarcoa.github.io/urtunes-website/](https://cmarcoa.github.io/urtunes-website/)
 
-## React Compiler
+## Requirements
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Before running the website, make sure you have:
 
-## Expanding the ESLint configuration
+- Node.js (version 24 recommended)
+- npm (included when installing Node.js)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Node.js can be downloaded from https://nodejs.org/.
+
+## How to Run the Website
+
+**1. Navigate to the website directory from the project root:**
+
+`cd website`
+
+**2. Install the required dependencies:**
+
+`npm ci`
+
+This automatically installs React, Vite, and all other dependencies used by the website.
+
+**3. Start the development server:**
+
+`npm run dev`
+
+**4. Open the local URL displayed in the terminal.**
+
+The default URL is usually http://localhost:5173/.
+
+To stop the server, press `Ctrl + C` in the terminal.
+
+## Technologies Used
+
+- **React** - Building reusable UI components
+- **JavaScript** - Handling website functionality
+- **CSS** - Styling, layouts and animations
+- **Vite** - Running and building the website
+- **Lucide React** - Providing icons used throughout the website
+
+## Building the Website
+
+To generate a production-ready version of the website, run:
+
+`npm run build`
+
+The generated files will be located in the `dist/` directory.
+
+The website is separate from the Android application and does not require an Android emulator or Gradle to run.
